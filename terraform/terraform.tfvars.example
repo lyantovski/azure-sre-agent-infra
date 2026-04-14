@@ -1,0 +1,7 @@
+# Copy this file to terraform.tfvars and fill in your values.
+
+environment_name = "srelab"
+location         = "eastus2"   # swedencentral | eastus2 | australiaeast
+
+subscription_id = "00000000-0000-0000-0000-000000000000"
+tenant_id       = "00000000-0000-0000-0000-000000000000"
