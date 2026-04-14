@@ -1,6 +1,6 @@
-# terraform-just-sre
+# Terraform Implemenation for Azure SRE agent
 
-Minimal Terraform configuration that provisions **only** the SRE Agent and its required supporting resources — no sample application (Grubify), no Container Registry, no alert rules.
+Minimal Terraform configuration that provisions the SRE Agent and its required supporting resources
 
 ## Resources created
 
